@@ -1,0 +1,19 @@
+# Future generated diagnostics. Existing tracked files remain unchanged.
+*.log
+/lastException*.txt
+/lastCleanException*.txt
+/lastCrash*.txt
+/UserData.lock
+
+# Selected generated caches, not ordinary mod packages or save data.
+/localthumbcache.package
+/avatarcache.package
+/clientDB.package
+/cachestr/
+
+# Keep future compressed downloads and video captures outside source control.
+*.zip
+*.rar
+*.7z
+*.avi
+*.mp4
